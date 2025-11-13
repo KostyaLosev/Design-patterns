@@ -1,0 +1,6 @@
+
+# Example shapes: lines starting with id then numbers.
+t1 0 0 3 0 0 4
+t2 0 0 1 1 2 2  # collinear -> invalid (area 0)
+p1 0 0 3 0 0 4 0 0 5
+invalid_line abc def
