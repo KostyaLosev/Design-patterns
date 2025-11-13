@@ -18,9 +18,7 @@ describe('TriangleService', () => {
 
   test('equilateral detection', () => {
     const tri = new TriangleEntity('t2', new Point(0,0), new Point(1, Math.sqrt(3)/1), new Point(2,0));
-    // expects: not collinear, maybe equilateral approx
     expect(TriangleService.isCollinear(tri)).toBe(false);
-    // at least check perimeter > 0 and area > 0
     expect(TriangleService.perimeter(tri)).toBeGreaterThan(0);
     expect(TriangleService.area(tri)).toBeGreaterThan(0);
   });

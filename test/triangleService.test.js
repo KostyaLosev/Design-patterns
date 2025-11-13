@@ -17,11 +17,8 @@ describe('TriangleService', () => {
     });
     test('equilateral detection', () => {
         const tri = new TriangleEntity_1.TriangleEntity('t2', new Point_1.Point(0, 0), new Point_1.Point(1, Math.sqrt(3) / 1), new Point_1.Point(2, 0));
-        // expects: not collinear, maybe equilateral approx
         expect(TriangleService_1.TriangleService.isCollinear(tri)).toBe(false);
-        // at least check perimeter > 0 and area > 0
         expect(TriangleService_1.TriangleService.perimeter(tri)).toBeGreaterThan(0);
         expect(TriangleService_1.TriangleService.area(tri)).toBeGreaterThan(0);
     });
 });
-//# sourceMappingURL=triangleService.test.js.map

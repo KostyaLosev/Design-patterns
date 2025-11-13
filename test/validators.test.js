@@ -8,4 +8,3 @@ describe('Line validator', () => {
         expect(() => (0, lineValidator_1.validateLineTokens)(['short'])).toThrow();
     });
 });
-//# sourceMappingURL=validators.test.js.map
